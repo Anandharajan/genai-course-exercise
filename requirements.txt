@@ -1,0 +1,5 @@
+transformers>=4.40.1
+accelerate>=0.27.2
+sentence-transformers
+openai
+datasets
